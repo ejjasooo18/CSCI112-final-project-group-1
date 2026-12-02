@@ -1,0 +1,9 @@
+# CSCI 112 Final Project - Group 1
+# Install with: pip install -r requirements.txt
+
+# AWS SDK for Python, used to create, load, and query the DynamoDB table.
+# A recent version is needed for multi-attribute GSI keys (state-index).
+boto3>=1.44.0
+
+# Reading and transforming the Olist CSV files before loading
+pandas>=2.2.0

@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------
+# Dataset (download from Kaggle: olistbr/brazilian-ecommerce)
+# Keep the folder in the repo, but not the CSV files.
+# ---------------------------------------------------------------
+data/*
+!data/.gitkeep
+*.csv
+
+# ---------------------------------------------------------------
+# AWS credentials and secrets (never commit Learner Lab keys)
+# ---------------------------------------------------------------
+.env
+.env.*
+.aws/
+credentials
+*.pem
+
+# ---------------------------------------------------------------
+# Python virtual environments (excluded from the submission too)
+# ---------------------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# ---------------------------------------------------------------
+# Python cache and build files
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------
+# Loader progress / logs (so a stopped load can resume locally)
+# ---------------------------------------------------------------
+load_progress.json
+*.log
+
+# ---------------------------------------------------------------
+# Submission archives (built at the end, not tracked)
+# ---------------------------------------------------------------
+*.zip
+
+# ---------------------------------------------------------------
+# Editor and OS files
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
